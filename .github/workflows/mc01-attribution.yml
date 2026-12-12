@@ -1,0 +1,15 @@
+# CANDIDATE TEMPLATE ONLY. Replace with exact DES-approved SHA; do not deploy as-is.
+name: MC01 source attribution candidate
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  probe:
+    if: github.event.pull_request.head.repo.id == github.event.pull_request.base.repo.id && github.event.pull_request.draft == false && github.actor_id == '310602177'
+    uses: BeerBelgio/Digital-EcoSystem/.github/workflows/mc01-attribution-v1.yml@51ad223f2deb75cbf04a8c9748689980a380d621
+    with:
+      trusted_ref: 51ad223f2deb75cbf04a8c9748689980a380d621
