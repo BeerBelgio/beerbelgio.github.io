@@ -1,0 +1,15 @@
+# MC01 COMMITS frontier preparation: hard-disabled pending a separate DES/owner GO.
+# No live notification, secret provisioning, or authority change is authorized by this file.
+name: Signal DataBrag from HUB
+on:
+  push:
+    branches: [main]
+permissions: {}
+jobs:
+  notify:
+    if: ${{ false && github.repository_id == '1366402920' && vars.RECOVERY_SOURCE_ENABLED == 'yes' && github.event_name == 'push' && github.ref == 'refs/heads/main' }}
+    uses: BeerBelgio/Digital-EcoSystem/.github/workflows/recovery-source.yml@51ad223f2deb75cbf04a8c9748689980a380d621
+    secrets:
+      RECOVERY_INTAKE_PRIVATE_KEY: ${{ secrets.RECOVERY_INTAKE_PRIVATE_KEY }}
+    with:
+      repository_id: '1366402920'
