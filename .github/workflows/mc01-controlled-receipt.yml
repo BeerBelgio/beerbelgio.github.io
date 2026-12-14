@@ -1,0 +1,12 @@
+# Template — do not install until reviewed DES reusable SHA is known.
+name: MC01 milestone original receipt
+on:
+  release:
+    types: [published]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  receipt:
+    if: github.repository_id == '1366402920' && github.repository == 'BeerBelgio/beerbelgio.github.io' && github.event_name == 'release' && github.event.action == 'published' && github.run_attempt == '1'
+    uses: BeerBelgio/Digital-EcoSystem/.github/workflows/mc01-controlled-receipt-v1.yml@107d6325b313e375bafb6e0da97c231b0e9bfe58
