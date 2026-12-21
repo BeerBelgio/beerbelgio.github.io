@@ -2,8 +2,7 @@
 
 Copyright © 2026 Matteo Belgiovine / BeerBelgio.
 
-This repository intentionally allows **non-commercial reuse with attribution**.
-Commercial use is **not granted by this repository** and requires a separate written agreement with Matteo Belgiovine.
+This repository intentionally allows noncommercial reuse of original material under the respective terms below. Uses outside the applicable license permissions require a separate written agreement with Matteo Belgiovine. Independently applicable third-party terms and rights under law remain unaffected.
 
 ## 1. Original website code — PolyForm Noncommercial 1.0.0
 
@@ -14,7 +13,7 @@ https://polyformproject.org/licenses/noncommercial/1.0.0/
 
 Required Notice: Copyright © 2026 Matteo Belgiovine / BeerBelgio — https://beerbelgio.github.io/
 
-In practical terms: non-commercial use, modification and redistribution are permitted under the PolyForm terms. Commercial use is not licensed here.
+Noncommercial use, modification and redistribution are permitted under the standard PolyForm terms, including its expressly permitted institutional and personal uses. Software uses outside those permissions require separate agreement. Preserve the existing Required Notice.
 
 ## 2. Original creative material — CC BY-NC 4.0
 
@@ -30,7 +29,7 @@ If modified, the reuse should also indicate that changes were made, as required 
 
 ## 3. Commercial use
 
-Commercial use, monetised reuse, resale, paid client work, incorporation into commercial products/services, or other use primarily intended for commercial advantage or monetary compensation is **not authorised under the repository licences above**.
+Commercial use of original material outside the applicable license permissions requires a separate agreement. This summary does not restrict the standard license's express permissions or rights granted independently by third-party terms or applicable law.
 
 For commercial licensing, contact Matteo Belgiovine to discuss permission and commercial terms, including compensation / revenue participation where applicable:
 

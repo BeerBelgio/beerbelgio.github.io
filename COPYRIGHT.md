@@ -10,8 +10,8 @@ Permitted reuse is governed by `LICENSE.md`:
 
 - original website code: PolyForm Noncommercial 1.0.0;
 - original creative material: CC BY-NC 4.0;
-- non-commercial reuse requires attribution;
-- commercial or monetised reuse is not automatically licensed and requires a separate written agreement with Matteo Belgiovine.
+- Attribution and notices follow the applicable license: CC BY-NC 4.0 for original creative material and the Required Notice under PolyForm for distributed original software.
+- Uses outside the applicable permissions require a separate written agreement with Matteo Belgiovine; independently granted third-party rights and rights under law remain unaffected.
 
 Preferred attribution:
 
