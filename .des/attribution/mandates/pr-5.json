@@ -1,0 +1,13 @@
+{
+  "schema": "MC01_ATTRIBUTION_V1",
+  "repository_id": 1366402920,
+  "pull_request": 5,
+  "mandate_ref": "DES-SHINY-CLEANUP-R3-S1-20261221",
+  "executor_role": "OWNER_DELEGATED",
+  "executors": [
+    "Echo"
+  ],
+  "collaboration": "NONE_DECLARED",
+  "acceptance": "OWNER_AUTHENTICATED_MERGE",
+  "scope": "EXACT_PR_HEAD"
+}
