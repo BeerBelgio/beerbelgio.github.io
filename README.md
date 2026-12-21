@@ -1,67 +1,38 @@
 # Matteo Belgiovine — Digital Hub
 
-**beerbelgio.github.io** is the personal digital hub of Matteo Belgiovine: musician and creator behind **BeerBelgio**, and digital / marketing consultant behind **sonoDGTL**.
+The personal digital hub of Matteo Belgiovine: musician and creator behind BeerBelgio, and digital / marketing consultant behind sonoDGTL.
 
-It is intentionally **not a traditional portfolio**. It is a small, independent place that introduces who I am, connects the two sides of my work, points to the channels where the actual work lives, and leaves some room to play.
+[Visit the HUB](https://beerbelgio.github.io/) · [Italiano](https://beerbelgio.github.io/it/)
 
-> **Fun is a serious thing.**
+It is intentionally not a traditional portfolio. It is a small, independent place that introduces who I am, connects the two sides of my work, points to the channels where the actual work lives, and leaves some room to play.
 
-## Why this exists
+> Fun is a serious thing.
 
-The project started as a replacement for a conventional link-in-bio page. Instead of relying on a third-party service, I wanted a space I could own, shape and keep deliberately small.
+## Explore
 
-That simple HUB gradually became a playground for interaction design: responsive layouts, custom SVG graphics, small interface experiments and the **LAVA** background — a canvas-based field of autonomous, draggable blobs that reacts to pointer movement, scrolling and direct interaction.
+The HUB brings together BeerBelgio, sonoDGTL, links to music and independent projects, and contact information. [INDEX HTML](https://beerbelgio.github.io/index-html/) and [B4~M4L](https://beerbelgio.github.io/b4-m4l/) have their own websites. The [sonoDGTL page](https://beerbelgio.github.io/sonodgtl/) presents my professional activity.
 
-The result is still a HUB first. The playful layer is there because the site should feel like mine, not because it needs to behave like a showcase.
+The site began as an independent alternative to a link-in-bio service. It grew into an interaction-design playground without losing that purpose. Try [FULL LAVA](https://beerbelgio.github.io/lava/) to move, grab and disturb the animated field. The playful background is optional, not a dependency for using the site.
 
-## What is inside
+<details>
+<summary>Technical information</summary>
 
-- **HUB** — bilingual EN / IT introduction, BeerBelgio / sonoDGTL gateways, quick links and contact.
-- **BeerBelgio** — music, creative identity and related links.
-- **Projects** — INDEX HTML and B4~M4L gateways, each linking to its own independent site.
-- **sonoDGTL** — dedicated EN / IT professional page.
-- **FULL LAVA** — distraction mode: move, scroll, grab, throw and disturb the field.
-- **Privacy / site info** — concise information about hosting, external services and data handling.
+### How it is made
 
-The site is built with **vanilla HTML, CSS and JavaScript** and hosted on **GitHub Pages**, with no framework or build system. Fonts and interface assets are served locally; external media is loaded only when needed.
+Small, fast and self-contained. Native HTML, CSS and JavaScript, responsive geometry, custom SVG and locally hosted assets. No first-party analytics, advertising pixels or profiling code; external media is loaded only when needed. The site includes privacy and service information.
 
-This repository contains the personal HUB only. Other BeerBelgio experiments and tool projects are kept separate.
+- index.html, it/: English and Italian HUB.
+- sonodgtl/, lava/: independent page sections.
+- assets/, lava.js: local artwork, fonts and the canvas interaction engine.
+- version.json: coherent public asset-generation marker.
+- sitemap.xml, sitemap-hub.xml, robots.txt: central discovery and HUB-specific index; independent projects keep their own SEO metadata and sitemap.
 
-## Project principles
+Hosted on GitHub Pages with no framework or build system. Desktop, portrait mobile and landscape mobile use deliberate layouts. Current published version: **1.4.0**. [Release history](https://github.com/BeerBelgio/beerbelgio.github.io/releases) · [CHANGELOG](CHANGELOG.md).
 
-- Small, fast and self-contained.
-- Desktop, portrait mobile and landscape mobile each keep a deliberate geometry.
-- Interaction should feel physical but remain optional.
-- No first-party analytics, advertising pixels or profiling code.
-- The LAVA field is playful background behaviour, not a dependency for using the site.
-- Code, creative material and third-party assets follow the terms described in the repository licensing files.
+</details>
 
-## Repository map
+## License and attribution
 
-- `/index.html` — main HUB (EN).
-- `/it/` — Italian HUB.
-- `/sonodgtl/` — sonoDGTL EN / IT pages.
-- `/lava/` — standalone FULL LAVA entry.
-- `/assets/` — local artwork, icons, fonts and social-preview assets.
-- `lava.js` — custom canvas / LAVA engine.
-- `version.json` — public build marker used to keep browser sessions on one coherent asset generation.
-- `sitemap.xml` — central sitemap index for the HUB, INDEX HTML and B4~M4L.
-- `sitemap-hub.xml` — HUB and sonoDGTL pages; each project maintains its own SEO metadata and sitemap.
-- `robots.txt` — site-wide crawling directives and central sitemap discovery.
-- `LICENSE.md`, `COPYRIGHT.md`, `THIRD_PARTY_NOTICES.md` — licensing, ownership and attribution.
+Mixed licensing applies to original website code, original creative material and third-party assets. See [LICENSE](LICENSE.md), [COPYRIGHT](COPYRIGHT.md) and [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md). Commercial reuse of original material requires a separate agreement where the applicable terms do not already permit it.
 
-## Version history
-
-Current releases and source snapshots: [GitHub Releases](https://github.com/BeerBelgio/beerbelgio.github.io/releases). Detailed version history: [CHANGELOG.md](CHANGELOG.md).
-
-## Licence
-
-The repository uses a mixed licensing structure. Original website code, original creative material and third-party assets are covered by the terms described in [`LICENSE.md`](LICENSE.md), [`COPYRIGHT.md`](COPYRIGHT.md) and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
-
-Commercial reuse of Matteo Belgiovine / BeerBelgio original material requires a separate agreement where the applicable licence does not already permit it.
-
----
-
-**Matteo Belgiovine / BeerBelgio**  
-Turin, Italy  
-https://beerbelgio.github.io/
+Matteo Belgiovine / BeerBelgio · Turin, Italy
