@@ -1,0 +1,13 @@
+{
+  "schema": "MC01_ATTRIBUTION_V1",
+  "repository_id": 1366402920,
+  "pull_request": 6,
+  "mandate_ref": "ATTR-002-EXT-20261231",
+  "executor_role": "OWNER_DELEGATED",
+  "executors": [
+    "Echo"
+  ],
+  "collaboration": "NONE_DECLARED",
+  "acceptance": "OWNER_AUTHENTICATED_MERGE",
+  "scope": "EXACT_PR_HEAD"
+}

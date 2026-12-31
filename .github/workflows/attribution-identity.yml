@@ -1,0 +1,16 @@
+# Hosted attribution identity gate. Pins the trusted DES revision.
+# Activation of the required status check in the ruleset is reserved to the owner.
+name: Attribution identity gate
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
+permissions:
+  contents: read
+  pull-requests: read
+  statuses: write
+jobs:
+  identity:
+    uses: BeerBelgio/Digital-EcoSystem/.github/workflows/attribution-identity.yml@7d1e9591bb91608a922e2996a37f963c33c5fd52
+    with:
+      des_ref: 7d1e9591bb91608a922e2996a37f963c33c5fd52
