@@ -1,5 +1,10 @@
 # Changelog
 
+## Post-1.4.0 maintenance — 1 January 2027 (ATTR-009 r3; governance procedure only)
+
+- Retires the unenrolled `MC01 source attribution candidate` caller (`.github/workflows/mc01-attribution.yml`): candidate bootstrap with no source enrollment, no active receipt, credit or consumer, superseded for commit-identity verification by the hosted DES `attribution / authorized identity` gate.
+- Preserves historical `.des/MC01-NOTICE.md`, `.des/attribution/mandates/` declarations and `commits-frontier.json`; the separate release receipt template remains unchanged. No site content, release, Pages configuration or rights are changed.
+
 ## 1.4.0 — 2026-10-22
 - Added a standalone Projects card between BeerBelgio and sonoDGTL, grouping INDEX HTML and B4~M4L with their original local SVG wordmarks and approved descriptions.
 - Restored the original orange background and cream text on Spotify / YouTube Featured buttons as an intentional graphic choice.
