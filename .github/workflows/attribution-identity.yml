@@ -9,8 +9,11 @@ permissions:
   contents: read
   pull-requests: read
   statuses: write
+concurrency:
+  group: attr-identity-${{ github.repository }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
 jobs:
   identity:
-    uses: BeerBelgio/Digital-EcoSystem/.github/workflows/attribution-identity.yml@7d1e9591bb91608a922e2996a37f963c33c5fd52
+    uses: BeerBelgio/Digital-EcoSystem/.github/workflows/attribution-identity.yml@7edbed18bb0812e30e6496aa20d989e888f9af2d
     with:
-      des_ref: 7d1e9591bb91608a922e2996a37f963c33c5fd52
+      des_ref: 7edbed18bb0812e30e6496aa20d989e888f9af2d
