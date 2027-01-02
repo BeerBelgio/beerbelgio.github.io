@@ -1,6 +1,6 @@
 # Copyright and reuse notice
 
-Copyright © 2026 Matteo Belgiovine.
+Copyright © 2026–2027 Matteo Belgiovine.
 
 Except where third-party rights are identified, the original code, written content, visual design, graphics and other original material in this repository are protected by copyright.
 
