@@ -1,6 +1,6 @@
 # Licensing
 
-Copyright © 2026 Matteo Belgiovine / BeerBelgio.
+Copyright © 2026–2027 Matteo Belgiovine / BeerBelgio.
 
 This repository intentionally allows noncommercial reuse of original material under the respective terms below. Uses outside the applicable license permissions require a separate written agreement with Matteo Belgiovine. Independently applicable third-party terms and rights under law remain unaffected.
 
